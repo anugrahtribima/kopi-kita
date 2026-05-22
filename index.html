@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Kita — Brewed with Passion</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#faf7f2] text-[#332211]">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-[#faf7f2]/90 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-wider text-[#6F4E37]">KOPI.KITA</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-[#6F4E37] transition">Home</a>
+                <a href="#about" class="hover:text-[#6F4E37] transition">Tentang Kami</a>
+                <a href="#menu" class="hover:text-[#6F4E37] transition">Menu</a>
+                <a href="#contact" class="hover:text-[#6F4E37] transition">Kontak</a>
+            </div>
+            <a href="#menu" class="bg-[#6F4E37] text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-[#593e2b] transition">
+                Pesan Sekarang
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="max-w-6xl mx-auto px-6 py-16 md:py-24 flex flex-col md:flex-row items-center gap-12">
+        <div class="flex-1 space-y-6">
+            <span class="bg-[#EEDC82] text-[#593e2b] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">
+                Freshly Brewed Daily
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                Mulailah Hari Anda dengan Secangkir <span class="text-[#6F4E37]">Kehangatan</span>
+            </h1>
+            <p class="text-stone-600 leading-relaxed max-w-md">
+                Lebih dari sekadar kafein. Kami menghadirkan biji kopi pilihan terbaik dari petani lokal, diseduh dengan cinta dan presisi.
+            </p>
+            <div class="flex space-x-4 pt-2">
+                <a href="#menu" class="bg-[#6F4E37] text-white px-8 py-3 rounded-xl font-medium shadow-lg shadow-[#6F4E37]/20 hover:bg-[#593e2b] transition">
+                    Lihat Menu
+                </a>
+                <a href="#about" class="border border-stone-300 px-8 py-3 rounded-xl font-medium hover:bg-stone-100 transition">
+                    Cerita Kami
+                </a>
+            </div>
+        </div>
+        <div class="flex-1 relative">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=800" 
+                 alt="Coffee Hero" 
+                 class="rounded-3xl shadow-2xl w-full object-cover h-[400px] md:h-[500px]">
+        </div>
+    </section>
+
+    <!-- FEATURES / KEUNGGULAN -->
+    <section class="bg-[#f3eee5] py-12 border-y border-stone-200">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-4">
+                <h3 class="font-semibold text-lg text-[#6F4E37] mb-2">☕ Biji Pilihan</h3>
+                <p class="text-sm text-stone-600">100% Arabika & Robusta dari perkebunan terbaik Nusantara.</p>
+            </div>
+            <div class="p-4">
+                <h3 class="font-semibold text-lg text-[#6F4E37] mb-2">🥐 Teman Ngopi</h3>
+                <p class="text-sm text-stone-600">Pastry dan camilan segar yang dipanggang setiap pagi.</p>
+            </div>
+            <div class="p-4">
+                <h3 class="font-semibold text-lg text-[#6F4E37] mb-2">🌿 Suasana Nyaman</h3>
+                <p class="text-sm text-stone-600">Tempat terbaik untuk produktif maupun sekadar bersantai.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG KAMI SECTION -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-16">
+        <div class="flex-1 order-2 md:order-1 relative">
+            <div class="grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=400" alt="Cafe interior" class="rounded-2xl shadow-md w-full h-64 object-cover">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&q=80&w=400" alt="Making coffee" class="rounded-2xl shadow-md w-full h-64 object-cover mt-8">
+            </div>
+        </div>
+        <div class="flex-1 order-1 md:order-2 space-y-6">
+            <h2 class="text-3xl font-bold tracking-tight md:text-4xl">
+                Menyajikan Kebahagiaan Sejak <span class="text-[#6F4E37]">2025</span>
+            </h2>
+            <p class="text-stone-600 leading-relaxed">
+                Di <strong>Kopi Kita</strong>, kami percaya bahwa secangkir kopi yang baik mampu menyatukan cerita, mencetuskan ide, dan memberikan ketenangan di tengah hiruk-pikuk hari. 
+            </p>
+            <p class="text-stone-600 leading-relaxed">
+                Dimulai dari sebuah kedai kecil di sudut Jakarta Barat, kami berkomitmen untuk menjaga kualitas rasa dengan mengkurasi biji kopi lokal secara ketat dan memanggangnya dengan profil terbaik demi kepuasan lidah Anda.
+            </p>
+            <div class="border-l-4 border-[#6F4E37] pl-4 italic text-stone-700">
+                "Bagi kami, membuat kopi bukan sekadar pekerjaan, melainkan sebuah seni dan dedikasi."
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="max-w-6xl mx-auto px-6 py-20 bg-stone-50 rounded-3xl border border-stone-100">
+        <div class="text-center max-w-xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold mb-4">Menu Terpopuler Kami</h2>
+            <p class="text-stone-600">Dari espresso klasik hingga racikan modern yang siap memanjakan lidahmu.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Item 1 -->
+            <div class="bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=500" alt="Latte" class="rounded-xl w-full h-48 object-cover mb-4">
+                <h3 class="font-semibold text-lg">Espresso Cream Latte</h3>
+                <p class="text-xs text-stone-500 mb-3">Espresso, susu segar, dan krim manis.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-[#6F4E37]">Rp 28.000</span>
+                    <button class="bg-[#f3eee5] text-[#6F4E37] p-2 rounded-full hover:bg-[#6F4E37] hover:text-white transition">+</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=500" alt="Americano" class="rounded-xl w-full h-48 object-cover mb-4">
+                <h3 class="font-semibold text-lg">Ice Americano</h3>
+                <p class="text-xs text-stone-500 mb-3">Double shot espresso dengan air dingin dan es.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-[#6F4E37]">Rp 22.000</span>
+                    <button class="bg-[#f3eee5] text-[#6F4E37] p-2 rounded-full hover:bg-[#6F4E37] hover:text-white transition">+</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&q=80&w=500" alt="Matcha" class="rounded-xl w-full h-48 object-cover mb-4">
+                <h3 class="font-semibold text-lg">Kyoto Matcha Latte</h3>
+                <p class="text-xs text-stone-500 mb-3">Matcha premium Jepang dipadu susu hangat.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-[#6F4E37]">Rp 30.000</span>
+                    <button class="bg-[#f3eee5] text-[#6F4E37] p-2 rounded-full hover:bg-[#6F4E37] hover:text-white transition">+</button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=500" alt="Croissant" class="rounded-xl w-full h-48 object-cover mb-4">
+                <h3 class="font-semibold text-lg">Butter Croissant</h3>
+                <p class="text-xs text-stone-500 mb-3">Pastry renyah dan gurih rasa mentega Prancis.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-[#6F4E37]">Rp 25.000</span>
+                    <button class="bg-[#f3eee5] text-[#6F4E37] p-2 rounded-full hover:bg-[#6F4E37] hover:text-white transition">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK & RESERVASI SECTION (NEW) -->
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-stone-200">
+            <!-- Kolon Kiri: Info Kontak Visual -->
+            <div class="space-y-6 flex flex-col justify-between">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Kunjungi Kedai Kami</h2>
+                    <p class="text-stone-600 leading-relaxed mb-6">
+                        Punya pertanyaan, kritik, saran, atau ingin memesan tempat untuk acara spesial? Hubungi kami langsung atau datang ke kedai kami.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <span class="text-xl">📍</span>
+                            <div>
+                                <h4 class="font-semibold text-[#6F4E37]">Lokasi</h4>
+                                <a href="https://maps.app.goo.gl/cmFsHetTnqLXcCwSA" target="_blank" class="text-sm text-stone-600 hover:underline">
+                                    Jl. Kemanggisan Utama Raya, Slipi, Kec. Palmerah, Kota Jakarta Barat
+                                </a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-xl">📞</span>
+                            <div>
+                                <h4 class="font-semibold text-[#6F4E37]">WhatsApp</h4>
+                                <a href="http://wa.me/6283836229657" target="_blank" class="text-sm text-stone-600 hover:underline">
+                                    +62 838-3622-9657
+                                </a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-xl">✉️</span>
+                            <div>
+                                <h4 class="font-semibold text-[#6F4E37]">Email</h4>
+                                <a href="mailto:halo@kopikita.com" class="text-sm text-stone-600 hover:underline">
+                                    halo@kopikita.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Embed Map mini supaya kelihatan niat banget websitenya -->
+                <div class="w-full h-40 bg-stone-100 rounded-xl overflow-hidden hidden sm:block relative border border-stone-200">
+                    <div class="absolute inset-0 bg-[#6F4E37]/5 flex items-center justify-center p-4 text-center">
+                        <a href="https://maps.app.goo.gl/cmFsHetTnqLXcCwSA" target="_blank" class="bg-white px-4 py-2 rounded-lg text-xs font-semibold shadow-sm text-[#6F4E37] hover:bg-[#6F4E37] hover:text-white transition">
+                            🗺️ Buka di Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolon Kanan: Form Kirim Pesan -->
+            <div class="bg-[#faf7f2] p-6 md:p-8 rounded-2xl border border-stone-200">
+                <h3 class="text-xl font-bold mb-4 text-[#6F4E37]">Kirim Pesan</h3>
+                <form action="#" class="space-y-4" onsubmit="event.preventDefault(); alert('Pesan berhasil terkirim! (Ini simulasi frontend)');">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Nama Lengkap</label>
+                        <input type="text" placeholder="Masukkan nama Anda" class="w-full bg-white border border-stone-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-[#6F4E37]" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Nomor WhatsApp</label>
+                        <input type="tel" placeholder="08123xxxx" class="w-full bg-white border border-stone-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-[#6F4E37]" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Pesan Anda</label>
+                        <textarea rows="9" placeholder="Tulis pesan atau rencana reservasi Anda di sini..." class="w-full bg-white border border-stone-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-[#6F4E37]" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#6F4E37] text-white py-3 rounded-xl font-medium text-sm hover:bg-[#593e2b] transition shadow-md shadow-[#6F4E37]/10">
+                        Kirim Sekarang
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#332211] text-stone-300 py-12">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold text-white tracking-wider">KOPI.KITA</h3>
+                <p class="text-sm text-stone-400 leading-relaxed">
+                    Menyediakan ruang nyaman dan kopi berkualitas tinggi sejak 2025. Temukan ketenanganmu di setiap sesapan.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Jam Operasional</h4>
+                <p class="text-sm text-stone-400">Senin - Jumat: 08.00 - 22.00 WIB</p>
+                <p class="text-sm text-stone-400 mt-2">Sabtu - Minggu: 07.00 - 23.00 WIB</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Lokasi Kami</h4>
+                <div class="mb-4">
+                    <a href="https://maps.app.goo.gl/cmFsHetTnqLXcCwSA" target="_blank" class="text-sm text-stone-400 hover:text-white transition">
+                        📍 Jl. Kemanggisan Utama Raya,<br>Slipi, Kec. Palmerah, Kota Jakarta Barat
+                    </a>
+                </div>
+                <div>
+                    <a href="http://wa.me/6283836229657" target="_blank" class="text-sm text-stone-400 hover:text-white transition">
+                        📞 +62 838-3622-9657
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 mt-12 pt-6 border-t border-stone-800 text-center text-xs text-stone-500">
+            &copy; 2026 Kopi Kita. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
